@@ -1,13 +1,8 @@
 # Лабораторная 8
 
-Расстановка ферзей. Вариант 11.
-
-Сборка и запуск из этой папки:
+[Отчёт](%D0%9E%D1%82%D1%87%D1%91%D1%82.md) · [PDF](https://raw.githubusercontent.com/vadimtarabuko2008-collab/mois-labs/main/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F%208/%D0%9E%D1%82%D1%87%D1%91%D1%82.pdf) · [DOCX](https://raw.githubusercontent.com/vadimtarabuko2008-collab/mois-labs/main/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F%208/%D0%9E%D1%82%D1%87%D1%91%D1%82.docx)
 
 ```sh
 clang -std=c11 lab8.c -o lab8
 ./lab8 8 Результаты/n08_result.txt
 ```
-
-Вместо clang можно использовать gcc.
-Размер доски: от 1 до 12. В выходной файл записываются все расстановки.
