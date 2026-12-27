@@ -1,0 +1,9 @@
+Tree 1: height=4 balanced=NO
+preorder: 1 2 4 8 3 5 6 7
+inorder: 8 4 2 1 6 5 7 3
+postorder: 8 4 2 6 7 5 3 1
+Tree 2: height=4 balanced=YES
+preorder: 1 2 4 8 5 3 6 7
+inorder: 8 4 2 5 1 6 3 7
+postorder: 8 4 5 2 6 7 3 1
+Isomorphic=NO
