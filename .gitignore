@@ -1,0 +1,5 @@
+.DS_Store
+a.out
+lab[1-8]
+*.o
+*.dSYM/
