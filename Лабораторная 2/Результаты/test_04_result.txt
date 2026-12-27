@@ -1,0 +1,3 @@
+n=36 m=36
+Euler=NO
+Hamilton=NO

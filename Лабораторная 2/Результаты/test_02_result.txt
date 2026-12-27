@@ -1,0 +1,3 @@
+n=33 m=33
+Euler=NO
+Hamilton=NO

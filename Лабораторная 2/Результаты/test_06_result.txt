@@ -1,0 +1,3 @@
+n=39 m=57
+Euler=NO
+Hamilton=NO
