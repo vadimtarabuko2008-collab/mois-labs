@@ -1,0 +1,11 @@
+Directed graph: n=30 m=65
+Strongly connected components: 1
+SCC 1: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30
+
+Undirected graph: n=30 m=45
+Blocks:
+Block 1: 29 30
+Block 2: 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29
+Block 3: 1 2
+Articulation points: 2 29
+Bridges: (1,2) (29,30)
